@@ -21,7 +21,9 @@
   <nav class="webring" aria-label="Castor Ridens webring">
     <a href="{{ $ring }}/{{ $ringID }}/previous" title="Previous in Castor Ridens" aria-label="Previous site in webring">←</a>
     <a href="{{ $ring }}/" title="Castor Ridens webring" aria-label="Castor Ridens webring">
-      <span class="beaver" aria-hidden="true"></span>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 20" width="32" height="20" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true">
+        <path d="M22 2h2v1h-2zM21 3h7v1h-7zM20 4h9v1h-9zM11 5h7v1h-7zM19 5h6v1h-6zM26 5h4v1h-4zM9 6h9v1h-9zM19 6h5v1h-5zM25 6h1v1h-1zM27 6h4v1h-4zM8 7h24v1h-24zM7 8h25v1h-25zM6 9h18v1h-18zM27 9h1v1h-1zM29 9h1v1h-1zM31 9h1v1h-1zM6 10h17v1h-17zM27 10h1v1h-1zM29 10h1v1h-1zM31 10h1v1h-1zM6 11h19v1h-19zM27 11h5v1h-5zM6 12h20v1h-20zM2 13h22v1h-22zM0 14h2v1h-2zM3 14h1v1h-1zM5 14h1v1h-1zM7 14h1v1h-1zM9 14h14v1h-14zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h1v1h-1zM6 15h1v1h-1zM8 15h1v1h-1zM10 15h12v1h-12zM0 16h2v1h-2zM3 16h1v1h-1zM5 16h1v1h-1zM7 16h1v1h-1zM9 16h11v1h-11zM2 17h7v1h-7zM11 17h9v1h-9zM10 18h3v1h-3zM16 18h3v1h-3z"/>
+      </svg>
     </a>
     <a href="{{ $ring }}/{{ $ringID }}/next" title="Next in Castor Ridens" aria-label="Next site in webring">→</a>
   </nav>
@@ -48,12 +50,5 @@
     box-shadow: none !important;
     opacity: 1;
   }
-  .webring .beaver {
-    display: block;
-    width: 32px;
-    height: 20px;
-    background-color: currentColor;
-    -webkit-mask: url("/castor-ridens.svg") center / contain no-repeat;
-    mask: url("/castor-ridens.svg") center / contain no-repeat;
-  }
+  .webring svg { display: block; }
 </style>
