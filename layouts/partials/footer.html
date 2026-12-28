@@ -1,4 +1,4 @@
-{{ $ringID := "van-campen-landschap" }}
+{{ $ringID := "vcvc" }}
 {{ $ring := "https://www.edwinwenink.xyz/castor-ridens" }}
 
 <div class="footer">
@@ -20,8 +20,8 @@
 
   <nav class="webring" aria-label="Castor Ridens webring">
     <a href="{{ $ring }}/{{ $ringID }}/previous" title="Previous in Castor Ridens" aria-label="Previous site in webring">←</a>
-    <a href="{{ $ring }}/" title="Castor Ridens webring">
-      <img src="{{ $ring }}/logo.svg" alt="Castor Ridens" width="32" height="20">
+    <a href="{{ $ring }}/" title="Castor Ridens webring" aria-label="Castor Ridens webring">
+      <span class="beaver" aria-hidden="true"></span>
     </a>
     <a href="{{ $ring }}/{{ $ringID }}/next" title="Next in Castor Ridens" aria-label="Next site in webring">→</a>
   </nav>
@@ -34,11 +34,26 @@
     align-items: center;
     gap: 0.5rem;
     margin-top: 1rem;
-    opacity: 0.5;
-    transition: opacity 0.2s;
   }
-  .webring:hover,
-  .webring:focus-within { opacity: 1; }
-  .webring a { color: inherit; text-decoration: none; }
-  .webring img { display: block; image-rendering: pixelated; }
+  .webring a {
+    color: inherit;
+    text-decoration: none;
+    opacity: 0.5;
+    transition: color 0.2s, opacity 0.2s;
+  }
+  .webring a:hover,
+  .webring a:focus-visible {
+    color: #fdb930 !important;
+    background: none !important;
+    box-shadow: none !important;
+    opacity: 1;
+  }
+  .webring .beaver {
+    display: block;
+    width: 32px;
+    height: 20px;
+    background-color: currentColor;
+    -webkit-mask: url("/castor-ridens.svg") center / contain no-repeat;
+    mask: url("/castor-ridens.svg") center / contain no-repeat;
+  }
 </style>
